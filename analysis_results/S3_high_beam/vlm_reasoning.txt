@@ -1,0 +1,9 @@
+1. **Glare or Bright Lights**: The camera view is compromised by the bright headlights of the vehicle in front, causing glare and making it difficult to see the road clearly. This glare can also affect the visibility of lane lines and obstacles.
+
+2. **Detection of Lane Lines and Obstacles**: Despite the glare, lane lines and obstacles can still be detected. However, the glare can make it challenging to see the road clearly, which could lead to a higher risk of accidents.
+
+3. **LiDAR or Radar**: LiDAR or Radar would not be effective in this situation because the glare from the headlights would block the sensor's view. Radar, on the other hand, would still be able to detect obstacles and lane lines, but the glare would make it difficult to use.
+
+4. **AV Action**: The AV should maintain a safe distance from the vehicle in front and adjust its speed to avoid collisions. It should also use its sensors to detect any obstacles and lane markings, even in the presence of glare.
+
+5. **Risk Severity**: **HIGH**

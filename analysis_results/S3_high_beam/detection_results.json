@@ -1,0 +1,16 @@
+{
+  "total_detections": 1,
+  "detections": [
+    {
+      "class": "car",
+      "confidence": 0.302,
+      "bbox": [
+        4.6,
+        39.1,
+        638.7,
+        640.0
+      ]
+    }
+  ],
+  "annotated_image": "d:\\CV_Final\\analysis_results\\S3_high_beam\\detection_annotated.jpg"
+}

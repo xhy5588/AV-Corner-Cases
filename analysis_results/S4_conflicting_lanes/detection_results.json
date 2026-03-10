@@ -1,0 +1,106 @@
+{
+  "total_detections": 10,
+  "detections": [
+    {
+      "class": "car",
+      "confidence": 0.767,
+      "bbox": [
+        336.5,
+        193.0,
+        371.2,
+        220.0
+      ]
+    },
+    {
+      "class": "car",
+      "confidence": 0.725,
+      "bbox": [
+        503.6,
+        196.8,
+        546.0,
+        228.2
+      ]
+    },
+    {
+      "class": "truck",
+      "confidence": 0.709,
+      "bbox": [
+        176.0,
+        178.4,
+        214.0,
+        207.8
+      ]
+    },
+    {
+      "class": "person",
+      "confidence": 0.654,
+      "bbox": [
+        91.0,
+        186.9,
+        106.3,
+        226.7
+      ]
+    },
+    {
+      "class": "car",
+      "confidence": 0.509,
+      "bbox": [
+        455.6,
+        195.2,
+        482.6,
+        214.3
+      ]
+    },
+    {
+      "class": "car",
+      "confidence": 0.436,
+      "bbox": [
+        0.4,
+        404.0,
+        638.6,
+        638.5
+      ]
+    },
+    {
+      "class": "person",
+      "confidence": 0.366,
+      "bbox": [
+        358.3,
+        570.6,
+        478.6,
+        639.8
+      ]
+    },
+    {
+      "class": "car",
+      "confidence": 0.356,
+      "bbox": [
+        377.2,
+        189.9,
+        394.8,
+        204.2
+      ]
+    },
+    {
+      "class": "bus",
+      "confidence": 0.337,
+      "bbox": [
+        528.0,
+        129.7,
+        639.7,
+        263.5
+      ]
+    },
+    {
+      "class": "truck",
+      "confidence": 0.306,
+      "bbox": [
+        528.2,
+        129.6,
+        639.8,
+        263.9
+      ]
+    }
+  ],
+  "annotated_image": "d:\\CV_Final\\analysis_results\\S4_conflicting_lanes\\detection_annotated.jpg"
+}

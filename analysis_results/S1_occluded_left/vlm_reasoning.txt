@@ -1,0 +1,17 @@
+1. **Hazards Present:**
+   - **Oncoming Traffic:** The blue truck is approaching from the right side of the intersection, potentially blocking the view of oncoming traffic.
+   - **Pedestrians:** There are pedestrians on the sidewalk, which could pose a risk if they are not paying attention to the vehicle in front.
+
+2. **Camera-Only AV Action:**
+   - **Avoiding Collision:** The camera-only AV would likely slow down and stop if it detects the oncoming truck approaching too closely.
+   - **Avoiding Obstacles:** It would also be cautious of any obstacles on the road, such as pedestrians or other vehicles.
+
+3. **LiDAR or Radar:**
+   - **LiDAR:** LiDAR can provide a 360-degree view of the environment, which could help the AV detect obstacles and adjust its path accordingly. However, it would not be able to see the truck directly in front of it.
+   - **Radar:** Radar can detect obstacles at a distance, but it would not be able to see the truck directly in front of it.
+
+4. **Safe Action for the AV:**
+   - **Slow Down and Stop:** The safest action for the AV would be to slow down and stop if it detects the oncoming truck approaching too closely. This would ensure that the truck does not hit the AV or other vehicles.
+
+5. **Risk Severity:**
+   - **LOW:** The risk is low because the AV is equipped with sensors and cameras to detect and avoid obstacles. However, the presence of oncoming traffic and pedestrians still poses a risk.

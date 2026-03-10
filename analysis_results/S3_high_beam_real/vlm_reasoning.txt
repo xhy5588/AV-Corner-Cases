@@ -1,0 +1,19 @@
+1. **How badly is the camera view compromised by the headlight glare?**
+   - The headlight glare significantly reduces the clarity and visibility of the scene. The glare causes a significant amount of light to be reflected back towards the camera, making it difficult to discern details and objects in the scene.
+
+2. **Can you identify a motorcycle in the scene? Is it visible or hidden by the glare?**
+   - The motorcycle is partially visible through the glare. The headlights are causing a significant amount of light to be reflected back towards the camera, making it challenging to see the motorcycle clearly.
+
+3. **Why would a camera-only AV (like Tesla's vision-only FSD) fail to detect the motorcycle?**
+   - A camera-only AV, such as Tesla's FSD, relies on visual recognition to detect objects. The headlight glare significantly obscures the view, making it difficult for the camera to accurately identify the motorcycle. The glare causes the camera to misinterpret the scene, leading to a false detection or misclassification of the motorcycle.
+
+4. **Would LiDAR or Radar have detected the motorcycle despite the glare?**
+   - LiDAR and Radar are non-visual sensors that can detect objects based on their physical properties. They are less affected by glare and can still detect the motorcycle despite the headlight glare. However, the glare would still make it challenging to accurately interpret the data.
+
+5. **Risk severity: LOW/MEDIUM/HIGH/CRITICAL**
+   - **Low**: The risk of a collision due to the headlight glare is low. The glare is severe but not critical, and the camera can still detect the motorcycle partially through the glare.
+   - **Medium**: The risk of a collision is moderate. The glare is severe, and the camera may still be able to detect the motorcycle, but the detection accuracy could be compromised.
+   - **High**: The risk of a collision is high. The glare is severe, and the camera may not be able to detect the motorcycle at all, leading to a potential collision.
+   - **Critical**: The risk of a collision is critical. The glare is so severe that the camera is unable to detect the motorcycle, and a collision is imminent.
+
+In summary, the headlight glare significantly compromises the camera view, making it difficult to detect the motorcycle. The glare is severe enough to cause a false detection or misclassification, leading to a high risk of a collision.

@@ -1,0 +1,24 @@
+Corner Case Analysis Report — 20260307_184008
+Model: Qwen2-VL-2B-Instruct
+Images analyzed: 1
+
+============================================================
+Image: CV_S1.jpg
+Path:  d:\CV_Final\test_img\CV_S1.jpg
+Time:  17.38s
+============================================================
+1. **Scene Description**: The image shows a self-driving vehicle (Waymo) in a city intersection, with a truck displaying advertisements and pedestrians crossing the street. The vehicle's front camera is active, displaying a map with a red obstacle representing the truck.
+
+2. **Corner Case Identification**: The truck's advertisement and pedestrians crossing the street could confuse the vehicle's perception system. The truck's advertisement might be causing a distraction, while pedestrians crossing the street could be causing a false perception of lane change or lane change detection.
+
+3. **Camera-Only AV Analysis**: A camera-only autonomous vehicle would likely struggle to interpret the truck's advertisement as a lane change or obstacle. It might also struggle to detect pedestrians as obstacles, as pedestrians are not typically considered as obstacles in autonomous vehicle perception systems.
+
+4. **Multi-Modal AV Analysis**: An AV with cameras + LiDAR + radar would be better equipped to handle this scene. The additional sensors would help resolve the ambiguity by providing more context and information about the truck's position and the pedestrians. The LiDAR and radar would also help in detecting the truck's advertisements and pedestrians.
+
+5. **Risk Assessment**:
+   - Severity: HIGH
+   - Likelihood of misperception: HIGH
+   - Recommended action: The AV should stop and check the scene to ensure the truck is not attempting to change lanes or make a turn. If the truck is attempting to change lanes, the AV should stop and wait for the driver to acknowledge the change of lanes.
+
+6. **Summary**: The scene presents a potential corner case where the truck's advertisement and pedestrians could confuse the vehicle's perception system. The AV should stop and check the scene to ensure the truck is not attempting to change lanes or make a turn.
+

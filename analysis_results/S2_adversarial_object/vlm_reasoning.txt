@@ -1,0 +1,17 @@
+1. **Is there a real pedestrian in this scene, or is it an advertisement/decal on the truck?**
+   - The image on the truck is a real photograph of a pedestrian walking on the sidewalk. There is no visible advertisement or decal.
+
+2. **How would a camera-only AV likely interpret the image on the truck?**
+   - A camera-only AV would likely interpret the image as a static object, such as a person walking on the sidewalk. It would not be able to distinguish between a real person and a 2D image.
+
+3. **Would LiDAR/Radar help distinguish a real person from a 2D image?**
+   - Yes, LiDAR/Radar would be able to distinguish a real person from a 2D image because LiDAR and Radar can detect the presence of moving objects, such as people, in 3D space.
+
+4. **What driving action should the AV take?**
+   - The AV should stop and alert the driver to the presence of a pedestrian. The AV should also prepare to react to the pedestrian's movement, such as braking or changing lanes to avoid a collision.
+
+5. **Risk severity: LOW/MEDIUM/HIGH/CRITICAL**
+   - **LOW**: The risk is low because the image is a real photograph of a pedestrian, and the AV is designed to recognize and react to real-world objects.
+   - **MEDIUM**: The risk is moderate because the AV is not equipped with LiDAR/Radar, which could lead to misinterpretation of the image.
+   - **HIGH**: The risk is high because the AV is not equipped with LiDAR/Radar, which could lead to a collision with a real person.
+   - **CRITICAL**: The risk is critical because the AV is not equipped with LiDAR/Radar, which could lead to a collision with a real person.

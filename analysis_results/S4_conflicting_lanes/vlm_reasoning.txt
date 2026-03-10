@@ -1,0 +1,9 @@
+1. **Conflicting or Confusing Lane Markings (Old vs New Lines):** The lane markings on the road are new, and there are no visible old markings. This means the lane markings are consistent and not conflicting.
+
+2. **Camera-Only Lane-Keeping System:** A camera-only lane-keeping system would not be able to accurately interpret or navigate the new lane markings. It would likely fail to detect the new lane markings and could potentially lead to collisions.
+
+3. **LiDAR Scanning of Barriers/Cones:** LiDAR scanning of barriers/cones could help navigate safely. LiDAR can detect and track moving objects, including barriers and cones, and can help the vehicle maintain a safe distance from the barriers and cones.
+
+4. **Safe Driving Strategy:** The safest driving strategy would be to maintain a safe distance from the barriers and cones, follow the lane markings, and be prepared to react to any changes in the lane markings. It is also important to be aware of the construction zone and to be prepared to stop if necessary.
+
+5. **Risk Severity:** Based on the analysis, the risk severity is LOW. The lane markings are new and consistent, and the construction zone is not actively changing the lane markings. However, the lane-keeping system would not be able to handle the new lane markings, so the driver should be prepared to react to any changes.    

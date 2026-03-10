@@ -1,0 +1,106 @@
+{
+  "total_detections": 10,
+  "detections": [
+    {
+      "class": "truck",
+      "confidence": 0.919,
+      "bbox": [
+        150.3,
+        172.2,
+        442.8,
+        382.3
+      ]
+    },
+    {
+      "class": "traffic light",
+      "confidence": 0.811,
+      "bbox": [
+        421.2,
+        166.9,
+        436.5,
+        202.2
+      ]
+    },
+    {
+      "class": "car",
+      "confidence": 0.752,
+      "bbox": [
+        517.1,
+        300.3,
+        550.4,
+        324.6
+      ]
+    },
+    {
+      "class": "car",
+      "confidence": 0.659,
+      "bbox": [
+        473.2,
+        298.0,
+        499.3,
+        318.8
+      ]
+    },
+    {
+      "class": "person",
+      "confidence": 0.644,
+      "bbox": [
+        629.9,
+        294.5,
+        639.7,
+        339.2
+      ]
+    },
+    {
+      "class": "car",
+      "confidence": 0.606,
+      "bbox": [
+        441.8,
+        296.0,
+        465.7,
+        314.6
+      ]
+    },
+    {
+      "class": "person",
+      "confidence": 0.577,
+      "bbox": [
+        614.2,
+        294.4,
+        626.1,
+        327.4
+      ]
+    },
+    {
+      "class": "person",
+      "confidence": 0.541,
+      "bbox": [
+        573.8,
+        295.1,
+        586.9,
+        327.2
+      ]
+    },
+    {
+      "class": "car",
+      "confidence": 0.539,
+      "bbox": [
+        0.7,
+        214.7,
+        525.8,
+        640.0
+      ]
+    },
+    {
+      "class": "car",
+      "confidence": 0.416,
+      "bbox": [
+        7.1,
+        416.5,
+        638.8,
+        639.1
+      ]
+    }
+  ],
+  "annotated_image": "d:\\CV_Final\\analysis_results\\S1_occluded_left\\detection_annotated.jpg"
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "image": "CV_S3_blind_1.png",
+    "total_detections": 1,
+    "detections": [
+      {
+        "class": "truck",
+        "confidence": 0.306
+      }
+    ],
+    "has_motorcycle": false,
+    "annotated_image": "d:\\CV_Final\\analysis_results\\S3_high_beam_real\\CV_S3_blind_1_annotated.jpg"
+  },
+  {
+    "image": "CV_S3_blind_2.png",
+    "total_detections": 2,
+    "detections": [
+      {
+        "class": "person",
+        "confidence": 0.426
+      },
+      {
+        "class": "car",
+        "confidence": 0.272
+      }
+    ],
+    "has_motorcycle": false,
+    "annotated_image": "d:\\CV_Final\\analysis_results\\S3_high_beam_real\\CV_S3_blind_2_annotated.jpg"
+  },
+  {
+    "image": "CV_S3_blind_3.jpg",
+    "total_detections": 0,
+    "detections": [],
+    "has_motorcycle": false,
+    "annotated_image": "d:\\CV_Final\\analysis_results\\S3_high_beam_real\\CV_S3_blind_3_annotated.jpg"
+  },
+  {
+    "image": "CV_S3_blind_4.jpg",
+    "total_detections": 0,
+    "detections": [],
+    "has_motorcycle": false,
+    "annotated_image": "d:\\CV_Final\\analysis_results\\S3_high_beam_real\\CV_S3_blind_4_annotated.jpg"
+  }
+]
